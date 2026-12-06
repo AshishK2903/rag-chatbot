@@ -1,4 +1,5 @@
 __pycache__
-aenv
+aenv/
 .env
 chatbot.db
+faiss_indexes/
